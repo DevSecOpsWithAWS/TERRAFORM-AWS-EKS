@@ -6,7 +6,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket = "sridevsecops-dev-1"
+    bucket = "sridevsecops-dev-1-updated"
     key = "expense-dev-eks-infrastructure-Updated"
     region = "us-east-1"
     dynamodb_table = "sridevsecops-dev-tb-1"
